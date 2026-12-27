@@ -1,0 +1,248 @@
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h1 class="text-center">
+            POS Employee Customer Restriction
+        </h1>
+        <h3 class="text-center">
+            Control Customer Visibility Based on POS Employees
+        </h3>
+        <p class="text-center">
+            <strong>Odoo 20.0 | Community & Enterprise</strong>
+        </p>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <div class="text-center">
+            <img src="banner.png"
+                 alt="POS Employee Customer Restriction"
+                 class="img-fluid"
+                 style="width: 100%;"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="text-center">
+            Overview
+        </h2>
+        <p class="text-center"
+           style="font-size: 16px; line-height: 1.8;">
+            POS Employee Customer Restriction allows businesses
+            to control which customers are visible to each cashier
+            in the Point of Sale.
+            Assign customers to specific HR employees and restrict
+            customer selection according to the currently logged-in
+            POS employee.
+        </p>
+        <p class="text-center">
+            The module integrates with Odoo's native POS HR
+            employee login and switching mechanism.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="text-center">
+            Key Features
+        </h2>
+
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="p-3">
+                    <h4>Employee-Based Assignment</h4>
+                    <p>
+                        Assign each customer to a specific
+                        HR employee directly from the customer form.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="p-3">
+                    <h4>Customer Visibility Restriction</h4>
+                    <p>
+                        Cashiers can access customers assigned
+                        to their employee profile.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="p-3">
+                    <h4>Unassigned Customers</h4>
+                    <p>
+                        Optionally allow customers without an
+                        assigned employee to remain available
+                        to all POS employees.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="p-3">
+                    <h4>POS Configuration</h4>
+                    <p>
+                        Enable or disable customer restrictions
+                        directly from the Point of Sale configuration.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="p-3">
+                    <h4>Employee Switching</h4>
+                    <p>
+                        Apply customer visibility rules according
+                        to the currently selected POS employee.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="p-3">
+                    <h4>Backend Validation</h4>
+                    <p>
+                        Validate customer assignment when POS
+                        orders are processed.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="text-center">
+            How It Works
+        </h2>
+
+        <div class="text-center">
+            <h4>1. Assign Customers</h4>
+            <p>
+                Open a customer record and select the responsible
+                employee in the POS Assigned Employee field.
+            </p>
+
+            <h4>2. Configure Your POS</h4>
+            <p>
+                Enable Employee Customer Restriction and configure
+                the unassigned customer access option.
+            </p>
+
+            <h4>3. Log In to POS</h4>
+            <p>
+                Cashiers log in using Odoo's native POS HR
+                employee authentication.
+            </p>
+
+            <h4>4. Access Allowed Customers</h4>
+            <p>
+                Customer visibility follows the configured
+                employee assignment rules.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="text-center">
+            Example
+        </h2>
+
+        <table class="table table-bordered text-center">
+            <thead>
+                <tr>
+                    <th>Customer</th>
+                    <th>Assigned Employee</th>
+                    <th>Ahmed</th>
+                    <th>Mohamed</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Customer A</td>
+                    <td>Ahmed</td>
+                    <td>Available</td>
+                    <td>Restricted</td>
+                </tr>
+                <tr>
+                    <td>Customer B</td>
+                    <td>Mohamed</td>
+                    <td>Restricted</td>
+                    <td>Available</td>
+                </tr>
+                <tr>
+                    <td>Customer C</td>
+                    <td>Unassigned</td>
+                    <td>Available*</td>
+                    <td>Available*</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="text-muted text-center">
+            * When Allow Unassigned Customers is enabled.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="text-center">
+            Requirements
+        </h2>
+        <ul>
+            <li>Odoo 20.0</li>
+            <li>Point of Sale</li>
+            <li>POS - HR (pos_hr)</li>
+            <li>Human Resources (hr)</li>
+        </ul>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="text-center">
+            Developer & Support
+        </h2>
+
+        <div class="text-center">
+            <h3>Abdallah Ahmed</h3>
+            <p>
+                Odoo Developer
+            </p>
+
+            <p>
+                <a href="https://wa.me/201153110580"
+                   target="_blank"
+                   class="btn btn-primary">
+                    Contact via WhatsApp
+                </a>
+            </p>
+
+            <p>
+                <a href="https://github.com/EngAbdalah/odoo-pos-employee-customer-restriction"
+                   target="_blank">
+                    GitHub Repository
+                </a>
+            </p>
+
+            <p>
+                <a href="https://youtu.be/EwbszrmcnC8"
+                   target="_blank">
+                    Watch the Demo Video
+                </a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_separator">
+</section>

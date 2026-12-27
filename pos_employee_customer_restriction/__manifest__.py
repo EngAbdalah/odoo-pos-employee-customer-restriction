@@ -12,6 +12,8 @@ validation when POS orders are processed.
 This module requires POS - HR (pos_hr), so cashiers use Odoo's native employee
 login and switching mechanism.
     """,
+    "author": "Abdallah Ahmed",
+    "website": "https://wa.me/201153110580 ",
     "depends": ["point_of_sale", "pos_hr", "hr"],
     "data": [
         "views/pos_config_views.xml",

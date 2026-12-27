@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_pos_employee_assignment" model="ir.ui.view">
+        <field name="name">res.partner.form.pos.employee.assignment</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                 <page string="Point of Sale ">
+                    <group string="Employee Assignment" name="pos_employee_assignment">
+                        <field name="pos_assigned_employee_id"
+                               options="{'no_create': True}"/>
+                    </group>
+                 </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="pos_config_view_form_employee_customer_restriction" model="ir.ui.view">
+        <field name="name">pos.config.form.employee.customer.restriction</field>
+        <field name="model">pos.config</field>
+        <field name="inherit_id" ref="point_of_sale.pos_config_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Employee Customer Access" name="employee_customer_access">
+                    <field name="enable_employee_customer_restriction"/>
+                    <field name="allow_unassigned_customers"
+                           invisible="not enable_employee_customer_restriction"/>
+                    <field name="employee_customer_manager_see_all"
+                           invisible="not enable_employee_customer_restriction"/>
+                    <div class="text-muted" colspan="2"
+                         invisible="not enable_employee_customer_restriction">
+                        Cashiers see customers assigned to them. Unassigned customers
+                        can be shared with all cashiers. POS employees must be configured
+                        in the Employees section of this POS and POS - HR must be enabled.
+                    </div>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -23,6 +23,9 @@ login and switching mechanism.
         "point_of_sale._assets_pos": [
             "pos_employee_customer_restriction/static/src/app/partner_list.js",
         ],
+        "images": [
+            "images/banner.png",
+        ],
     },
     "license": "LGPL-3",
     "installable": True,
